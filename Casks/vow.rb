@@ -1,10 +1,10 @@
 # frozen_string_literal: true
 
 cask "vow" do
-  version "1.0.29"
-  sha256 "7e3f205a3163fa09a500982c1ec6664c7608714963595ba57b83eff8e127ca59"
+  version "1.0.31"
+  sha256 "eeccaa7c8d679ce64df9b2db0be80de47381c1f726dadbaa62d56fa2972393ed"
 
-  url "https://raw.githubusercontent.com/byarnav/offline-lock-releases/main/Vow-#{version}.dmg"
+  url "https://github.com/byarnav/offline-lock-releases/releases/download/v#{version}/Vow.dmg"
   name "Vow"
   desc "System-level offline lock on a timer"
   homepage "https://vow.byarnav.com/"
